@@ -8,10 +8,10 @@ I recently completed a Master of Science in Engineering in Software Engineering 
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Medical Visual Analytics Platform](https://github.com/YousefMelhem/4DT911-Project-In-Visualization-and-Data-Analysis) | Multimodal medical-case exploration using BioBERT, PubMedCLIP, UMAP, Nuxt, D3.js, and FastAPI. |
+| [Medical Visual Analytics Platform](https://github.com/YousefMelhem/medical-visual-analytics) | Multimodal medical-case exploration using BioBERT, PubMedCLIP, UMAP, Nuxt, D3.js, and FastAPI. |
 | [AI Impact on Occupations](https://github.com/YousefMelhem/Advanced-Information-Visualization) | Interactive D3.js analysis of the projected impact of AI on more than 400 occupations. |
 | [Global Demographics Dashboard](https://github.com/YousefMelhem/Information-Visualization) | Coordinated interactive visualizations for exploring population data across 233 countries. |
-| [Parallel and Distributed Computing](https://github.com/YousefMelhem/4DT906-Parallel-and-Distributed) | High-performance matrix multiplication using SIMD, OpenMP, MPI, and CUDA. |
+| [Parallel and Distributed Computing](https://github.com/YousefMelhem/high-performance-matrix-multiplication) | High-performance matrix multiplication using SIMD, OpenMP, MPI, and CUDA. |
 
 ## Systems used in practice
 
