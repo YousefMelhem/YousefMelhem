@@ -9,6 +9,7 @@ I recently completed a Master of Science in Engineering in Software Engineering 
 | Project | What it demonstrates |
 | --- | --- |
 | [TimeReady](https://github.com/YousefMelhem/TimeReady) | Employee scheduling and time-tracking desktop application built with C#, .NET 10, Avalonia UI, and SQLite, with layered architecture, role-based access, payroll CSV export, and automated tests. |
+| [Faktura Generator](https://github.com/YousefMelhem/faktura-generator) | Cross-platform Swedish invoicing desktop application built with C#, .NET 10, Avalonia UI, SQLite, and QuestPDF, with PDF generation, automatic VAT calculations, customer lookup, and a revenue dashboard. |
 | [Medical Visual Analytics Platform](https://github.com/YousefMelhem/medical-visual-analytics) | Multimodal medical-case exploration using BioBERT, PubMedCLIP, UMAP, Nuxt, D3.js, and FastAPI. |
 | [AI Impact on Occupations](https://github.com/YousefMelhem/Advanced-Information-Visualization) | Interactive D3.js analysis of the projected impact of AI on more than 400 occupations. |
 | [Global Demographics Dashboard](https://github.com/YousefMelhem/Information-Visualization) | Coordinated interactive visualizations for exploring population data across 233 countries. |
