@@ -29,5 +29,5 @@ I recently completed a Master of Science in Engineering in Software Engineering 
 
 ## Connect
 
-- [Portfolio](https://yousefmelhem.github.io/)
+- [Portfolio](https://yousefmelhem.github.io/portfolio/)
 - [LinkedIn](https://www.linkedin.com/in/yousef-thamer-mohammad-540693290)
